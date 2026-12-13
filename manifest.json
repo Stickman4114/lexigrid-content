@@ -1,7 +1,7 @@
 {
-  "contentVersion": 1,
-  "updateNoteTr": "Yeni bölümler ve kartpostallar indirildi!",
-  "updateNoteEn": "New levels and postcards downloaded!",
+  "contentVersion": 2,
+  "updateNoteTr": "Yılbaşı teması geldi! Mutlu yıllar!",
+  "updateNoteEn": "New Year theme is here! Happy New Year!",
   "worldTourUrl": "WorldTourConfig.json",
   "worldTourVersion": "1",
   "levelPacks": [
@@ -22,14 +22,14 @@
     "defaultImageVersion": "1",
     "rules": [
       {
-        "id": "winter_theme",
-        "titleTr": "Kış Teması",
-        "titleEn": "Winter Theme",
-        "startDate": "2026-12-20",
-        "endDate": "2027-01-10",
-        "imageUrl": "images/home/home_winter.jpg",
+        "id": "newyear_theme",
+        "titleTr": "Yılbaşı Teması",
+        "titleEn": "New Year Theme",
+        "startDate": "",
+        "endDate": "2027-01-15",
+        "imageUrl": "images/home/home_newyear.jpg",
         "version": "1",
-        "enabled": false
+        "enabled": true
       }
     ]
   }
