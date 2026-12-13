@@ -1,0 +1,2569 @@
+{
+    "language":  "en",
+    "levels":  [
+                   {
+                       "id":  1,
+                       "letters":  "CAT",
+                       "gridRows":  3,
+                       "gridCols":  3,
+                       "words":  [
+                                     {
+                                         "text":  "ACT",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "CAT",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  2,
+                       "letters":  "EAT",
+                       "gridRows":  3,
+                       "gridCols":  3,
+                       "words":  [
+                                     {
+                                         "text":  "ATE",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "EAT",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TEA",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  3,
+                       "letters":  "ART",
+                       "gridRows":  4,
+                       "gridCols":  3,
+                       "words":  [
+                                     {
+                                         "text":  "ART",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "RAT",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TAR",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  4,
+                       "letters":  "STAR",
+                       "gridRows":  5,
+                       "gridCols":  4,
+                       "words":  [
+                                     {
+                                         "text":  "STAR",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ART",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "RAT",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SAT",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "TAR",
+                                          "ARTS",
+                                          "RATS"
+                                      ]
+                   },
+                   {
+                       "id":  5,
+                       "letters":  "TIME",
+                       "gridRows":  4,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "ITEM",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "TIME",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "MET",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TIE",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "MITE",
+                                          "EMIT"
+                                      ]
+                   },
+                   {
+                       "id":  6,
+                       "letters":  "WORD",
+                       "gridRows":  5,
+                       "gridCols":  4,
+                       "words":  [
+                                     {
+                                         "text":  "WORD",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ROW",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ROD",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  7,
+                       "letters":  "GOLD",
+                       "gridRows":  5,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "GOLD",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "DOG",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "LOG",
+                                         "row":  2,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "OLD",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "GOD"
+                                      ]
+                   },
+                   {
+                       "id":  8,
+                       "letters":  "PLAY",
+                       "gridRows":  5,
+                       "gridCols":  4,
+                       "words":  [
+                                     {
+                                         "text":  "PLAY",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "LAP",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "LAY",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "PAY",
+                                         "row":  4,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "PAL",
+                                          "ALP"
+                                      ]
+                   },
+                   {
+                       "id":  9,
+                       "letters":  "GAME",
+                       "gridRows":  4,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "GAME",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "MEGA",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "AGE",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "GEM",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "MAE"
+                                      ]
+                   },
+                   {
+                       "id":  10,
+                       "letters":  "TEAM",
+                       "gridRows":  4,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "MATE",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "MEAT",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TEAM",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "EAT",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "TEA",
+                                          "TAME",
+                                          "MAT",
+                                          "MET"
+                                      ]
+                   },
+                   {
+                       "id":  11,
+                       "letters":  "CARE",
+                       "gridRows":  5,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "RACE",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "CARE",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "EAR",
+                                         "row":  2,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "CAR",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ARE",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ACE",
+                                          "ARC",
+                                          "ERA"
+                                      ]
+                   },
+                   {
+                       "id":  12,
+                       "letters":  "LINE",
+                       "gridRows":  5,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "LINE",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "NILE",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "LIE",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "NIL",
+                                         "row":  2,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  13,
+                       "letters":  "NOTE",
+                       "gridRows":  4,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "NOTE",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "TONE",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "NET",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ONE",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "TEN",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "TOE",
+                                          "NOT",
+                                          "EON"
+                                      ]
+                   },
+                   {
+                       "id":  14,
+                       "letters":  "POST",
+                       "gridRows":  5,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "POST",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SPOT",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "STOP",
+                                         "row":  1,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "POT",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "TOP",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "OPT",
+                                          "SOT",
+                                          "POTS",
+                                          "TOPS"
+                                      ]
+                   },
+                   {
+                       "id":  15,
+                       "letters":  "FLOW",
+                       "gridRows":  7,
+                       "gridCols":  4,
+                       "words":  [
+                                     {
+                                         "text":  "FLOW",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "FOWL",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "WOLF",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "LOW",
+                                         "row":  4,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "OWL",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  16,
+                       "letters":  "EARTH",
+                       "gridRows":  6,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "EARTH",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "HEART",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "HEAR",
+                                         "row":  1,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "HEAT",
+                                         "row":  3,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "HAT",
+                                         "row":  3,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ART",
+                                          "EAR",
+                                          "ERA",
+                                          "RATE",
+                                          "TEAR",
+                                          "HATE",
+                                          "HARE"
+                                      ]
+                   },
+                   {
+                       "id":  17,
+                       "letters":  "LIGHT",
+                       "gridRows":  6,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "LIGHT",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "GILT",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "HILT",
+                                         "row":  2,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "HIT",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "LIT",
+                                         "row":  5,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "GIT"
+                                      ]
+                   },
+                   {
+                       "id":  18,
+                       "letters":  "WATER",
+                       "gridRows":  6,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "WATER",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "RATE",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TEAR",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "WEAR",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ART",
+                                         "row":  3,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "EAR",
+                                          "ERA",
+                                          "WAR",
+                                          "RAW",
+                                          "EAT",
+                                          "TEA",
+                                          "WARE"
+                                      ]
+                   },
+                   {
+                       "id":  19,
+                       "letters":  "STONE",
+                       "gridRows":  6,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "STONE",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "TONES",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "NOTE",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TONE",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ONE",
+                                         "row":  3,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "NET",
+                                          "TEN",
+                                          "SET",
+                                          "SON",
+                                          "NOT",
+                                          "SENT",
+                                          "NEST",
+                                          "NOSE"
+                                      ]
+                   },
+                   {
+                       "id":  20,
+                       "letters":  "PLANT",
+                       "gridRows":  6,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "PLANT",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "PANT",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "PLAN",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ANT",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "TAP",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "TAN",
+                                          "PAN",
+                                          "NAP",
+                                          "PAT",
+                                          "LAP",
+                                          "PAL",
+                                          "PLAT"
+                                      ]
+                   },
+                   {
+                       "id":  21,
+                       "letters":  "DREAM",
+                       "gridRows":  5,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "DREAM",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "DARE",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "DEAR",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "MADE",
+                                         "row":  1,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "READ",
+                                         "row":  4,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ARE",
+                                          "ARM",
+                                          "EAR",
+                                          "ERA",
+                                          "MAD",
+                                          "MAR",
+                                          "RAM",
+                                          "RED",
+                                          "MARE",
+                                          "MEAD"
+                                      ]
+                   },
+                   {
+                       "id":  22,
+                       "letters":  "SMILE",
+                       "gridRows":  7,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "SMILE",
+                                         "row":  4,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "LIME",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "MILE",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SLIM",
+                                         "row":  3,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "LIE",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ELM",
+                                          "ISLE",
+                                          "MILES",
+                                          "LIMES"
+                                      ]
+                   },
+                   {
+                       "id":  23,
+                       "letters":  "CLOUD",
+                       "gridRows":  5,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "CLOUD",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "COLD",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "LOUD",
+                                         "row":  3,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "DUO",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "OLD",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "CLOD",
+                                          "COD",
+                                          "CUD",
+                                          "DOC"
+                                      ]
+                   },
+                   {
+                       "id":  24,
+                       "letters":  "BREAD",
+                       "gridRows":  7,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "BREAD",
+                                         "row":  3,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "BEAR",
+                                         "row":  3,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "DARE",
+                                         "row":  5,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "DEAR",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "READ",
+                                         "row":  1,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ARE",
+                                          "BAD",
+                                          "BAR",
+                                          "BED",
+                                          "EAR",
+                                          "ERA",
+                                          "RED",
+                                          "BARE",
+                                          "BEAD",
+                                          "BARD"
+                                      ]
+                   },
+                   {
+                       "id":  25,
+                       "letters":  "TRAIN",
+                       "gridRows":  7,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "TRAIN",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "RAIN",
+                                         "row":  3,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "RANT",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "AIR",
+                                         "row":  5,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ART",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ANT",
+                                          "RAN",
+                                          "RAT",
+                                          "TAN",
+                                          "TAR",
+                                          "TIN",
+                                          "TARN"
+                                      ]
+                   },
+                   {
+                       "id":  26,
+                       "letters":  "SPARK",
+                       "gridRows":  6,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "SPARK",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "PARK",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ARK",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ASK",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "PAR",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "RAP",
+                                          "SAP",
+                                          "SPA",
+                                          "RASP",
+                                          "SPAR"
+                                      ]
+                   },
+                   {
+                       "id":  27,
+                       "letters":  "CHAIR",
+                       "gridRows":  6,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "CHAIR",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ARCH",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "HAIR",
+                                         "row":  1,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "RICH",
+                                         "row":  2,
+                                         "col":  6,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "AIR",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ARC",
+                                          "CAR",
+                                          "CHAR",
+                                          "CHAI"
+                                      ]
+                   },
+                   {
+                       "id":  28,
+                       "letters":  "OCEAN",
+                       "gridRows":  7,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "OCEAN",
+                                         "row":  3,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "CANE",
+                                         "row":  3,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "CONE",
+                                         "row":  5,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ONCE",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ONE",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ACE",
+                                          "CAN",
+                                          "EON",
+                                          "ACNE"
+                                      ]
+                   },
+                   {
+                       "id":  29,
+                       "letters":  "MUSIC",
+                       "gridRows":  5,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "MUSIC",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SIM",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SUM",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "SIC"
+                                      ]
+                   },
+                   {
+                       "id":  30,
+                       "letters":  "TRAIL",
+                       "gridRows":  8,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "TRAIL",
+                                         "row":  3,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "TRIAL",
+                                         "row":  3,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "RAIL",
+                                         "row":  2,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TAIL",
+                                         "row":  0,
+                                         "col":  6,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "AIR",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ART",
+                                          "LIT",
+                                          "RAT",
+                                          "TAR",
+                                          "LIAR",
+                                          "LAIR",
+                                          "RIAL"
+                                      ]
+                   },
+                   {
+                       "id":  31,
+                       "letters":  "PLANET",
+                       "gridRows":  8,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "PLANET",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "PLANE",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "PLANT",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "PLATE",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "LATE",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TALE",
+                                         "row":  5,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ANT",
+                                          "APE",
+                                          "ATE",
+                                          "EAT",
+                                          "LAP",
+                                          "LET",
+                                          "NAP",
+                                          "NET",
+                                          "PAL",
+                                          "PAN",
+                                          "PAT",
+                                          "PEA",
+                                          "PEN",
+                                          "PET",
+                                          "TAN",
+                                          "TAP",
+                                          "TEA",
+                                          "TEN",
+                                          "LEAN",
+                                          "LEAP",
+                                          "NEAT",
+                                          "PALE",
+                                          "PANE",
+                                          "PANT",
+                                          "PEAL",
+                                          "PEAT",
+                                          "PELT",
+                                          "PLAN",
+                                          "PLEA",
+                                          "TAPE",
+                                          "PANEL",
+                                          "PETAL"
+                                      ]
+                   },
+                   {
+                       "id":  32,
+                       "letters":  "GARDEN",
+                       "gridRows":  7,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "GARDEN",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ANGER",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "GRADE",
+                                         "row":  4,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "GRAND",
+                                         "row":  6,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "RANGE",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "DARE",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "AGE",
+                                          "AND",
+                                          "ARE",
+                                          "DEN",
+                                          "EAR",
+                                          "END",
+                                          "ERA",
+                                          "NAG",
+                                          "RAG",
+                                          "RAN",
+                                          "RED",
+                                          "AGED",
+                                          "DARN",
+                                          "DEAR",
+                                          "DRAG",
+                                          "EARN",
+                                          "GEAR",
+                                          "NEAR",
+                                          "RAGE",
+                                          "RANG",
+                                          "READ",
+                                          "REND",
+                                          "DANGER",
+                                          "GANDER"
+                                      ]
+                   },
+                   {
+                       "id":  33,
+                       "letters":  "SILVER",
+                       "gridRows":  6,
+                       "gridCols":  10,
+                       "words":  [
+                                     {
+                                         "text":  "SILVER",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "LIVER",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "LIVES",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "LIVE",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "RISE",
+                                         "row":  1,
+                                         "col":  7,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "VEIL",
+                                         "row":  4,
+                                         "col":  6,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "IRE",
+                                          "LIE",
+                                          "REV",
+                                          "SIR",
+                                          "VIE",
+                                          "EVIL",
+                                          "ISLE",
+                                          "RIVE",
+                                          "SIRE",
+                                          "VILE",
+                                          "SLIVER"
+                                      ]
+                   },
+                   {
+                       "id":  34,
+                       "letters":  "BRIDGE",
+                       "gridRows":  9,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "BRIDGE",
+                                         "row":  3,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "RIDGE",
+                                         "row":  3,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "BRIDE",
+                                         "row":  5,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "RIDE",
+                                         "row":  5,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "BIRD",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "RED",
+                                         "row":  2,
+                                         "col":  7,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "BED",
+                                          "BID",
+                                          "BIG",
+                                          "DIG",
+                                          "IRE",
+                                          "RIB",
+                                          "RID",
+                                          "RIG",
+                                          "BIDE",
+                                          "BRED",
+                                          "BRIG",
+                                          "DIRE",
+                                          "DRIB",
+                                          "GIRD",
+                                          "GRID"
+                                      ]
+                   },
+                   {
+                       "id":  35,
+                       "letters":  "FOREST",
+                       "gridRows":  7,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "FOREST",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "FORTE",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "STORE",
+                                         "row":  2,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "FORT",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "REST",
+                                         "row":  6,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ROSE",
+                                         "row":  4,
+                                         "col":  4,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "FOE",
+                                          "FOR",
+                                          "ORE",
+                                          "REF",
+                                          "ROE",
+                                          "ROT",
+                                          "SET",
+                                          "SOT",
+                                          "TOE",
+                                          "FORE",
+                                          "FRET",
+                                          "ROTE",
+                                          "SERF",
+                                          "SORE",
+                                          "SORT",
+                                          "TORE",
+                                          "FOSTER",
+                                          "SOFTER"
+                                      ]
+                   },
+                   {
+                       "id":  36,
+                       "letters":  "CASTLE",
+                       "gridRows":  9,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "CASTLE",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "LEAST",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SCALE",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SLATE",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "STALE",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "LATE",
+                                         "row":  2,
+                                         "col":  6,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ACE",
+                                          "ACT",
+                                          "ALE",
+                                          "ATE",
+                                          "CAT",
+                                          "EAT",
+                                          "LET",
+                                          "SAT",
+                                          "SEA",
+                                          "SET",
+                                          "TEA",
+                                          "CASE",
+                                          "CAST",
+                                          "CATS",
+                                          "EAST",
+                                          "LACE",
+                                          "LAST",
+                                          "SALE",
+                                          "SALT",
+                                          "SEAL",
+                                          "SEAT",
+                                          "SLAT",
+                                          "TALE",
+                                          "TEAL",
+                                          "CLEAT",
+                                          "STEAL",
+                                          "TALES"
+                                      ]
+                   },
+                   {
+                       "id":  37,
+                       "letters":  "SPRING",
+                       "gridRows":  9,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "SPRING",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "GRINS",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "RINGS",
+                                         "row":  5,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "RING",
+                                         "row":  5,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SING",
+                                         "row":  5,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SPIN",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "GIN",
+                                          "NIP",
+                                          "PIG",
+                                          "PIN",
+                                          "RIG",
+                                          "RIP",
+                                          "SIN",
+                                          "SIP",
+                                          "SIR",
+                                          "GRIN",
+                                          "GRIP",
+                                          "PINS",
+                                          "RIPS",
+                                          "SIGN",
+                                          "SNIP",
+                                          "SPRIG",
+                                          "PRIGS"
+                                      ]
+                   },
+                   {
+                       "id":  38,
+                       "letters":  "WINTER",
+                       "gridRows":  8,
+                       "gridCols":  9,
+                       "words":  [
+                                     {
+                                         "text":  "WINTER",
+                                         "row":  3,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "WRITE",
+                                         "row":  3,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "RENT",
+                                         "row":  1,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TWIN",
+                                         "row":  6,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "WINE",
+                                         "row":  0,
+                                         "col":  7,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "WIRE",
+                                         "row":  7,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "IRE",
+                                          "NET",
+                                          "NEW",
+                                          "NIT",
+                                          "TIN",
+                                          "WET",
+                                          "WIN",
+                                          "WIT",
+                                          "NEWT",
+                                          "REIN",
+                                          "RITE",
+                                          "TERN",
+                                          "TIER",
+                                          "TIRE",
+                                          "WREN",
+                                          "WRIT",
+                                          "INERT",
+                                          "INTER",
+                                          "TWINE"
+                                      ]
+                   },
+                   {
+                       "id":  39,
+                       "letters":  "SUMMER",
+                       "gridRows":  7,
+                       "gridCols":  9,
+                       "words":  [
+                                     {
+                                         "text":  "SUMMER",
+                                         "row":  2,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SERUM",
+                                         "row":  2,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "RUSE",
+                                         "row":  4,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SURE",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "USER",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SUM",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "EMU",
+                                          "MUM",
+                                          "RUM",
+                                          "SUE",
+                                          "USE",
+                                          "MUSE",
+                                          "MUMS",
+                                          "RUMS"
+                                      ]
+                   },
+                   {
+                       "id":  40,
+                       "letters":  "STREAM",
+                       "gridRows":  8,
+                       "gridCols":  9,
+                       "words":  [
+                                     {
+                                         "text":  "MASTER",
+                                         "row":  2,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "STREAM",
+                                         "row":  2,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SMART",
+                                         "row":  1,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "STEAM",
+                                         "row":  0,
+                                         "col":  7,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "STAR",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "TEAM",
+                                         "row":  4,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ARE",
+                                          "ARM",
+                                          "ART",
+                                          "ATE",
+                                          "EAR",
+                                          "EAT",
+                                          "ERA",
+                                          "MAR",
+                                          "MAT",
+                                          "MET",
+                                          "RAM",
+                                          "RAT",
+                                          "SAT",
+                                          "SEA",
+                                          "SET",
+                                          "TAR",
+                                          "TEA",
+                                          "ARMS",
+                                          "ARTS",
+                                          "EAST",
+                                          "MARE",
+                                          "MARS",
+                                          "MART",
+                                          "MAST",
+                                          "MATE",
+                                          "MEAT",
+                                          "RAMS",
+                                          "RATE",
+                                          "RATS",
+                                          "REAM",
+                                          "REST",
+                                          "SAME",
+                                          "SEAM",
+                                          "SEAT",
+                                          "SETA",
+                                          "STEM",
+                                          "TAME",
+                                          "TARS",
+                                          "TEAR",
+                                          "TRAM",
+                                          "RATES",
+                                          "STARE",
+                                          "TEARS",
+                                          "TEAMS",
+                                          "TERMS"
+                                      ]
+                   },
+                   {
+                       "id":  41,
+                       "letters":  "BRIGHT",
+                       "gridRows":  8,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "BRIGHT",
+                                         "row":  3,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "BIRTH",
+                                         "row":  3,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "GIRTH",
+                                         "row":  2,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "RIGHT",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "BRIG",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "GRIT",
+                                         "row":  5,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "BIG",
+                                          "BIT",
+                                          "GIB",
+                                          "GIT",
+                                          "HIT",
+                                          "RIB",
+                                          "RIG",
+                                          "GIRT",
+                                          "TRIG"
+                                      ]
+                   },
+                   {
+                       "id":  42,
+                       "letters":  "GOLDEN",
+                       "gridRows":  9,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "GOLDEN",
+                                         "row":  5,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "LODGE",
+                                         "row":  4,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "OLDEN",
+                                         "row":  3,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "DONE",
+                                         "row":  3,
+                                         "col":  4,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "GOLD",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "LONG",
+                                         "row":  7,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "DEN",
+                                          "DOE",
+                                          "DOG",
+                                          "DON",
+                                          "EGO",
+                                          "END",
+                                          "GEL",
+                                          "GOD",
+                                          "LED",
+                                          "LEG",
+                                          "LOG",
+                                          "NOD",
+                                          "ODE",
+                                          "OLD",
+                                          "ONE",
+                                          "DOGE",
+                                          "DOLE",
+                                          "DONG",
+                                          "GLEN",
+                                          "GONE",
+                                          "LEND",
+                                          "LODE",
+                                          "LONE",
+                                          "NODE",
+                                          "OGLE",
+                                          "LONGED"
+                                      ]
+                   },
+                   {
+                       "id":  43,
+                       "letters":  "MARKET",
+                       "gridRows":  7,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "MARKET",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "MAKER",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TAMER",
+                                         "row":  2,
+                                         "col":  7,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "MAKE",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "MARK",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TAKE",
+                                         "row":  5,
+                                         "col":  4,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ARE",
+                                          "ARK",
+                                          "ARM",
+                                          "ART",
+                                          "ATE",
+                                          "EAR",
+                                          "EAT",
+                                          "ERA",
+                                          "MAR",
+                                          "MAT",
+                                          "MET",
+                                          "RAM",
+                                          "RAT",
+                                          "TAR",
+                                          "TEA",
+                                          "MARE",
+                                          "MART",
+                                          "MATE",
+                                          "MEAT",
+                                          "RAKE",
+                                          "RATE",
+                                          "REAM",
+                                          "TAME",
+                                          "TEAK",
+                                          "TEAM",
+                                          "TEAR",
+                                          "TRAM",
+                                          "TREK"
+                                      ]
+                   },
+                   {
+                       "id":  44,
+                       "letters":  "CANDLE",
+                       "gridRows":  6,
+                       "gridCols":  10,
+                       "words":  [
+                                     {
+                                         "text":  "CANDLE",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "CLEAN",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "DANCE",
+                                         "row":  0,
+                                         "col":  7,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "LANCE",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "LAND",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "LANE",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ACE",
+                                          "ALE",
+                                          "AND",
+                                          "CAD",
+                                          "CAN",
+                                          "DEN",
+                                          "END",
+                                          "LAD",
+                                          "LED",
+                                          "ACNE",
+                                          "CANE",
+                                          "CLAD",
+                                          "CLAN",
+                                          "DACE",
+                                          "DALE",
+                                          "DEAL",
+                                          "DEAN",
+                                          "ELAN",
+                                          "LACE",
+                                          "LADE",
+                                          "LEAD",
+                                          "LEAN",
+                                          "LEND",
+                                          "ELAND",
+                                          "LACED",
+                                          "LADEN"
+                                      ]
+                   },
+                   {
+                       "id":  45,
+                       "letters":  "TEMPLE",
+                       "gridRows":  8,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "TEMPLE",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "MEET",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "MELT",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "PELT",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TEEM",
+                                         "row":  5,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ELM",
+                                         "row":  5,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "EEL",
+                                          "LEE",
+                                          "LET",
+                                          "MET",
+                                          "PET",
+                                          "TEE",
+                                          "PEEL"
+                                      ]
+                   },
+                   {
+                       "id":  46,
+                       "letters":  "ISLAND",
+                       "gridRows":  8,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "ISLAND",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SLAIN",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SNAIL",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "LAID",
+                                         "row":  4,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "LAND",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SAND",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "AID",
+                                          "AIL",
+                                          "AND",
+                                          "DIN",
+                                          "LAD",
+                                          "LID",
+                                          "NIL",
+                                          "SAD",
+                                          "SIN",
+                                          "AIDS",
+                                          "AILS",
+                                          "DAIS",
+                                          "DIAL",
+                                          "LADS",
+                                          "LAIN",
+                                          "LIDS",
+                                          "NAIL",
+                                          "SAID",
+                                          "SAIL",
+                                          "SLID",
+                                          "DIALS",
+                                          "LANDS",
+                                          "NAILS"
+                                      ]
+                   },
+                   {
+                       "id":  47,
+                       "letters":  "SHADOW",
+                       "gridRows":  4,
+                       "gridCols":  9,
+                       "words":  [
+                                     {
+                                         "text":  "SHADOW",
+                                         "row":  2,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "DASH",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SHAD",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SHOW",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SODA",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "WASH",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ADO",
+                                          "ASH",
+                                          "HAD",
+                                          "HAS",
+                                          "HOW",
+                                          "SAD",
+                                          "SAW",
+                                          "SOD",
+                                          "SOW",
+                                          "WAD",
+                                          "WAS",
+                                          "WHO",
+                                          "SHAW",
+                                          "SHOD",
+                                          "WADS",
+                                          "WHOA"
+                                      ]
+                   },
+                   {
+                       "id":  48,
+                       "letters":  "TRAVEL",
+                       "gridRows":  7,
+                       "gridCols":  9,
+                       "words":  [
+                                     {
+                                         "text":  "TRAVEL",
+                                         "row":  2,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ALERT",
+                                         "row":  2,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ALTER",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "LATER",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "RATE",
+                                         "row":  6,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "TALE",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ALE",
+                                          "ARE",
+                                          "ART",
+                                          "ATE",
+                                          "EAR",
+                                          "EAT",
+                                          "ERA",
+                                          "LET",
+                                          "RAT",
+                                          "REV",
+                                          "TAR",
+                                          "TEA",
+                                          "VAT",
+                                          "VET",
+                                          "AVER",
+                                          "EARL",
+                                          "LATE",
+                                          "LAVE",
+                                          "RAVE",
+                                          "REAL",
+                                          "TARE",
+                                          "TEAL",
+                                          "TEAR",
+                                          "VALE",
+                                          "VEAL",
+                                          "RAVEL",
+                                          "VALET"
+                                      ]
+                   },
+                   {
+                       "id":  49,
+                       "letters":  "WONDER",
+                       "gridRows":  7,
+                       "gridCols":  11,
+                       "words":  [
+                                     {
+                                         "text":  "WONDER",
+                                         "row":  2,
+                                         "col":  5,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "DRONE",
+                                         "row":  0,
+                                         "col":  6,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "OWNER",
+                                         "row":  4,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "DONE",
+                                         "row":  0,
+                                         "col":  6,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "DOWN",
+                                         "row":  3,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "WORD",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "DEN",
+                                          "DEW",
+                                          "DOE",
+                                          "DON",
+                                          "END",
+                                          "EON",
+                                          "NEW",
+                                          "NOD",
+                                          "NOR",
+                                          "NOW",
+                                          "ODE",
+                                          "ONE",
+                                          "ORE",
+                                          "OWE",
+                                          "OWN",
+                                          "RED",
+                                          "ROD",
+                                          "ROE",
+                                          "ROW",
+                                          "WED",
+                                          "WOE",
+                                          "WON",
+                                          "DOER",
+                                          "DREW",
+                                          "NERD",
+                                          "NODE",
+                                          "REDO",
+                                          "REND",
+                                          "RODE",
+                                          "WEND",
+                                          "WORE",
+                                          "WORN",
+                                          "WREN",
+                                          "DROWN",
+                                          "ENDOW",
+                                          "ROWED"
+                                      ]
+                   },
+                   {
+                       "id":  50,
+                       "letters":  "SIGNAL",
+                       "gridRows":  8,
+                       "gridCols":  9,
+                       "words":  [
+                                     {
+                                         "text":  "SIGNAL",
+                                         "row":  2,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ALIGN",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SLING",
+                                         "row":  4,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "GAIN",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SAIL",
+                                         "row":  4,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SIGN",
+                                         "row":  6,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "AIL",
+                                          "GAS",
+                                          "GIN",
+                                          "LAG",
+                                          "NAG",
+                                          "NIL",
+                                          "SAG",
+                                          "SIN",
+                                          "AILS",
+                                          "GALS",
+                                          "GINS",
+                                          "LAGS",
+                                          "LAIN",
+                                          "NAGS",
+                                          "NAIL",
+                                          "SANG",
+                                          "SLAG",
+                                          "SNAG",
+                                          "GAINS",
+                                          "NAILS",
+                                          "SLAIN",
+                                          "SLANG",
+                                          "SNAIL"
+                                      ]
+                   }
+               ]
+}

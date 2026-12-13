@@ -1,0 +1,45 @@
+{
+  "levelsPerLandmark": 5,
+  "regions": [
+    {
+      "id": "cappadocia",
+      "names": [ { "lang": "tr", "text": "Kapadokya" }, { "lang": "en", "text": "Cappadocia" } ],
+      "landmarks": [
+        { "id": "cappadocia_fairy_chimneys", "names": [ { "lang": "tr", "text": "Peri Bacaları" }, { "lang": "en", "text": "Fairy Chimneys" } ], "skyTop": "#F7B267", "skyBottom": "#F4845F", "ground": "#B5651D" },
+        { "id": "cappadocia_balloon_valley", "names": [ { "lang": "tr", "text": "Balon Vadisi" }, { "lang": "en", "text": "Balloon Valley" } ], "skyTop": "#8EC5FC", "skyBottom": "#F9D29D", "ground": "#C97B4A" }
+      ]
+    },
+    {
+      "id": "egypt",
+      "names": [ { "lang": "tr", "text": "Mısır" }, { "lang": "en", "text": "Egypt" } ],
+      "landmarks": [
+        { "id": "egypt_pyramids", "names": [ { "lang": "tr", "text": "Altın Piramitler" }, { "lang": "en", "text": "Golden Pyramids" } ], "skyTop": "#FFD194", "skyBottom": "#F6A55B", "ground": "#D9A45B" },
+        { "id": "egypt_nile_sunset", "names": [ { "lang": "tr", "text": "Nil Gün Batımı" }, { "lang": "en", "text": "Nile Sunset" } ], "skyTop": "#6A4C93", "skyBottom": "#FF8C61", "ground": "#3D5A80" }
+      ]
+    },
+    {
+      "id": "japan",
+      "names": [ { "lang": "tr", "text": "Japonya" }, { "lang": "en", "text": "Japan" } ],
+      "landmarks": [
+        { "id": "japan_cherry_blossoms", "names": [ { "lang": "tr", "text": "Kiraz Çiçekleri" }, { "lang": "en", "text": "Cherry Blossoms" } ], "skyTop": "#FBC2EB", "skyBottom": "#A6C1EE", "ground": "#E7A1B0" },
+        { "id": "japan_fuji_dawn", "names": [ { "lang": "tr", "text": "Fuji Şafağı" }, { "lang": "en", "text": "Fuji Dawn" } ], "skyTop": "#4B6CB7", "skyBottom": "#F7B7A3", "ground": "#2E4057" }
+      ]
+    },
+    {
+      "id": "switzerland",
+      "names": [ { "lang": "tr", "text": "İsviçre" }, { "lang": "en", "text": "Switzerland" } ],
+      "landmarks": [
+        { "id": "switzerland_alpine_lake", "names": [ { "lang": "tr", "text": "Alp Gölü" }, { "lang": "en", "text": "Alpine Lake" } ], "skyTop": "#74EBD5", "skyBottom": "#ACB6E5", "ground": "#3B7A57" },
+        { "id": "switzerland_snowy_cabin", "names": [ { "lang": "tr", "text": "Karlı Kulübe" }, { "lang": "en", "text": "Snowy Cabin" } ], "skyTop": "#A1C4FD", "skyBottom": "#E0EAFC", "ground": "#F2F6FA" }
+      ]
+    },
+    {
+      "id": "greece",
+      "names": [ { "lang": "tr", "text": "Yunanistan" }, { "lang": "en", "text": "Greece" } ],
+      "landmarks": [
+        { "id": "greece_white_islands", "names": [ { "lang": "tr", "text": "Beyaz Adalar" }, { "lang": "en", "text": "White Islands" } ], "skyTop": "#56CCF2", "skyBottom": "#CFEFFF", "ground": "#1F6FB2" },
+        { "id": "greece_ancient_temple", "names": [ { "lang": "tr", "text": "Antik Tapınak" }, { "lang": "en", "text": "Ancient Temple" } ], "skyTop": "#F6D365", "skyBottom": "#FDA085", "ground": "#C2A878" }
+      ]
+    }
+  ]
+}

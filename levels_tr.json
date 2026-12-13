@@ -1,0 +1,2331 @@
+{
+    "language":  "tr",
+    "levels":  [
+                   {
+                       "id":  1,
+                       "letters":  "KAR",
+                       "gridRows":  3,
+                       "gridCols":  3,
+                       "words":  [
+                                     {
+                                         "text":  "ARK",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KAR",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  2,
+                       "letters":  "KAS",
+                       "gridRows":  4,
+                       "gridCols":  3,
+                       "words":  [
+                                     {
+                                         "text":  "AKS",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KAS",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SAK",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  3,
+                       "letters":  "KOŞ",
+                       "gridRows":  3,
+                       "gridCols":  3,
+                       "words":  [
+                                     {
+                                         "text":  "ŞOK",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KOŞ",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  4,
+                       "letters":  "KALE",
+                       "gridRows":  5,
+                       "gridCols":  4,
+                       "words":  [
+                                     {
+                                         "text":  "KALE",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ELA",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KAL",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KEL",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  5,
+                       "letters":  "MASA",
+                       "gridRows":  3,
+                       "gridCols":  4,
+                       "words":  [
+                                     {
+                                         "text":  "MASA",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ASA",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "AMA",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  6,
+                       "letters":  "KAPI",
+                       "gridRows":  3,
+                       "gridCols":  4,
+                       "words":  [
+                                     {
+                                         "text":  "KAPI",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "PAK",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KAP",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  7,
+                       "letters":  "KARA",
+                       "gridRows":  5,
+                       "gridCols":  4,
+                       "words":  [
+                                     {
+                                         "text":  "KARA",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ARA",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ARK",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KAR",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  8,
+                       "letters":  "SIRA",
+                       "gridRows":  5,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "SARI",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SIRA",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ARI",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SIR",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  9,
+                       "letters":  "ELMA",
+                       "gridRows":  4,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "ALEM",
+                                         "row":  1,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ELMA",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ELA",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "MAL",
+                                         "row":  1,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  10,
+                       "letters":  "AĞAÇ",
+                       "gridRows":  4,
+                       "gridCols":  4,
+                       "words":  [
+                                     {
+                                         "text":  "AĞAÇ",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ÇAĞ",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "AĞA",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  11,
+                       "letters":  "DENİZ",
+                       "gridRows":  7,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "ZİNDE",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "DENİZ",
+                                         "row":  2,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "DİZE",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "DİZ",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "DİN",
+                                         "row":  4,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  12,
+                       "letters":  "KİTAP",
+                       "gridRows":  7,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "KATİP",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KİTAP",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "PATİK",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TAKİP",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "TİP",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "KAT",
+                                          "PAK",
+                                          "PAT",
+                                          "PİK",
+                                          "ATİK"
+                                      ]
+                   },
+                   {
+                       "id":  13,
+                       "letters":  "KALEM",
+                       "gridRows":  4,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "KALEM",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ALEM",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ELMA",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KALE",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "MAL",
+                                         "row":  1,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ELA",
+                                          "KAL",
+                                          "KAM",
+                                          "KEL",
+                                          "KEM",
+                                          "MEAL",
+                                          "EMLAK",
+                                          "KELAM"
+                                      ]
+                   },
+                   {
+                       "id":  14,
+                       "letters":  "ORMAN",
+                       "gridRows":  5,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "ORMAN",
+                                         "row":  1,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ROMAN",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ONAR",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ORAN",
+                                         "row":  3,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "MOR",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "NAR",
+                                          "NAM",
+                                          "RAM",
+                                          "ROM",
+                                          "NORM"
+                                      ]
+                   },
+                   {
+                       "id":  15,
+                       "letters":  "ÇİÇEK",
+                       "gridRows":  6,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "ÇİÇEK",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KEÇİ",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ÇEKİ",
+                                         "row":  2,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "EKİ",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ÇEK",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  16,
+                       "letters":  "ŞEHİR",
+                       "gridRows":  6,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "ŞEHİR",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ŞİRE",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ERİŞ",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "HER",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  17,
+                       "letters":  "SAHİL",
+                       "gridRows":  7,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "SAHİL",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SİLAH",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ASİL",
+                                         "row":  5,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "HAL",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SAL",
+                                         "row":  0,
+                                         "col":  6,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ASİ",
+                                          "HİS",
+                                          "İLAH",
+                                          "SALİH"
+                                      ]
+                   },
+                   {
+                       "id":  18,
+                       "letters":  "SABAH",
+                       "gridRows":  6,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "SABAH",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SAHA",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ABA",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "BAS",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "HAS",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "SAH"
+                                      ]
+                   },
+                   {
+                       "id":  19,
+                       "letters":  "BAHAR",
+                       "gridRows":  5,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "BAHAR",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "BAR",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ARA",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "HAR",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ABA",
+                                          "RAB"
+                                      ]
+                   },
+                   {
+                       "id":  20,
+                       "letters":  "TARLA",
+                       "gridRows":  5,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "TARLA",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ALA",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ALT",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ARA",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "TAR",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ART",
+                                          "ATA"
+                                      ]
+                   },
+                   {
+                       "id":  21,
+                       "letters":  "KANAT",
+                       "gridRows":  6,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "KANAT",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KANT",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TANK",
+                                         "row":  5,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ATA",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KAN",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ANA",
+                                          "ANT",
+                                          "KAT",
+                                          "TAN",
+                                          "TAKA"
+                                      ]
+                   },
+                   {
+                       "id":  22,
+                       "letters":  "SOKAK",
+                       "gridRows":  5,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "SOKAK",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KASK",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KAS",
+                                         "row":  2,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KOK",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SAK",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "AKS",
+                                          "KAK",
+                                          "SOK"
+                                      ]
+                   },
+                   {
+                       "id":  23,
+                       "letters":  "KADIN",
+                       "gridRows":  5,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "KADIN",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "AKIN",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KADI",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ANI",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KAN",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "AKI",
+                                          "KIN",
+                                          "KANI"
+                                      ]
+                   },
+                   {
+                       "id":  24,
+                       "letters":  "MASAL",
+                       "gridRows":  6,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "MASAL",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "MASA",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "AMA",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "MAL",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SAL",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ALA",
+                                          "ASA",
+                                          "LAM",
+                                          "SAM",
+                                          "ALMA",
+                                          "ASMA",
+                                          "LAMA"
+                                      ]
+                   },
+                   {
+                       "id":  25,
+                       "letters":  "PAZAR",
+                       "gridRows":  6,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "PAZAR",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ARAP",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "PARA",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ARA",
+                                         "row":  2,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ZAR",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ARP",
+                                          "AZAR",
+                                          "RAP"
+                                      ]
+                   },
+                   {
+                       "id":  26,
+                       "letters":  "TAVAN",
+                       "gridRows":  5,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "TAVAN",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "VATAN",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TAVA",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ANA",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "TAN",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ATA",
+                                          "ANT",
+                                          "TAV",
+                                          "VAN"
+                                      ]
+                   },
+                   {
+                       "id":  27,
+                       "letters":  "KAVAK",
+                       "gridRows":  5,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "KAVAK",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "VAKA",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KAV",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "AKA",
+                                         "row":  2,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+
+                                      ]
+                   },
+                   {
+                       "id":  28,
+                       "letters":  "KABAK",
+                       "gridRows":  6,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "KABAK",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KABA",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "BAK",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ABA",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "BAKA"
+                                      ]
+                   },
+                   {
+                       "id":  29,
+                       "letters":  "ÇANAK",
+                       "gridRows":  7,
+                       "gridCols":  5,
+                       "words":  [
+                                     {
+                                         "text":  "KAÇAN",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KAÇ",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ÇAN",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KAN",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ÇANAK",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "AKA",
+                                          "ANA",
+                                          "ÇAK",
+                                          "AÇAN"
+                                      ]
+                   },
+                   {
+                       "id":  30,
+                       "letters":  "KAYIK",
+                       "gridRows":  4,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "KAYIK",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "AYIK",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KAY",
+                                         "row":  0,
+                                         "col":  6,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "YAKI",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "AYI",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "AKI",
+                                          "KAK",
+                                          "YAK"
+                                      ]
+                   },
+                   {
+                       "id":  31,
+                       "letters":  "KARTAL",
+                       "gridRows":  6,
+                       "gridCols":  9,
+                       "words":  [
+                                     {
+                                         "text":  "KARTAL",
+                                         "row":  1,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "AKTAR",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "TARLA",
+                                         "row":  1,
+                                         "col":  6,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KARA",
+                                         "row":  0,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KART",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KRAL",
+                                         "row":  3,
+                                         "col":  5,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ALT",
+                                          "ARA",
+                                          "ARK",
+                                          "ART",
+                                          "ATA",
+                                          "KAL",
+                                          "KAR",
+                                          "KAT",
+                                          "TAR",
+                                          "AKAR",
+                                          "ARAK",
+                                          "KALA",
+                                          "TARAK",
+                                          "KATAR"
+                                      ]
+                   },
+                   {
+                       "id":  32,
+                       "letters":  "BAYRAK",
+                       "gridRows":  7,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "BAYRAK",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "AYAK",
+                                         "row":  3,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KARA",
+                                         "row":  5,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KAYA",
+                                         "row":  3,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "YARA",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "BAR",
+                                         "row":  1,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ABA",
+                                          "AKA",
+                                          "ARA",
+                                          "ARK",
+                                          "BAY",
+                                          "KAR",
+                                          "KAY",
+                                          "RAY",
+                                          "YAK",
+                                          "YAR",
+                                          "AKAR",
+                                          "ARAK",
+                                          "AYAR",
+                                          "BAKA",
+                                          "KABA",
+                                          "YAKA"
+                                      ]
+                   },
+                   {
+                       "id":  33,
+                       "letters":  "YAPRAK",
+                       "gridRows":  7,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "YAPRAK",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "PARKA",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KARA",
+                                         "row":  3,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KAYA",
+                                         "row":  0,
+                                         "col":  6,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "YARA",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "PARK",
+                                         "row":  3,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "AKA",
+                                          "ARA",
+                                          "ARK",
+                                          "ARP",
+                                          "AYAK",
+                                          "KAP",
+                                          "KAR",
+                                          "KAY",
+                                          "PAK",
+                                          "PAY",
+                                          "RAP",
+                                          "RAY",
+                                          "YAK",
+                                          "YAP",
+                                          "YAR",
+                                          "AKAR",
+                                          "ARAK",
+                                          "ARAP",
+                                          "AYAR",
+                                          "KAPA",
+                                          "PARA",
+                                          "YAKA"
+                                      ]
+                   },
+                   {
+                       "id":  34,
+                       "letters":  "TOPRAK",
+                       "gridRows":  8,
+                       "gridCols":  9,
+                       "words":  [
+                                     {
+                                         "text":  "TOPRAK",
+                                         "row":  3,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ORTAK",
+                                         "row":  3,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KART",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KOTA",
+                                         "row":  5,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ORTA",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "PARK",
+                                         "row":  1,
+                                         "col":  6,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ARK",
+                                          "ARP",
+                                          "ART",
+                                          "KAP",
+                                          "KAR",
+                                          "KAT",
+                                          "KOP",
+                                          "KOR",
+                                          "KOT",
+                                          "ORA",
+                                          "PAK",
+                                          "PAT",
+                                          "POT",
+                                          "RAP",
+                                          "ROT",
+                                          "TAR",
+                                          "TOP",
+                                          "TOR",
+                                          "AKOR",
+                                          "KARO",
+                                          "KORT",
+                                          "OPAK",
+                                          "APORT"
+                                      ]
+                   },
+                   {
+                       "id":  35,
+                       "letters":  "BARDAK",
+                       "gridRows":  5,
+                       "gridCols":  9,
+                       "words":  [
+                                     {
+                                         "text":  "BARDAK",
+                                         "row":  2,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KABAR",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ARDA",
+                                         "row":  1,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "DARA",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KABA",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KARA",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ABA",
+                                          "ADA",
+                                          "AKA",
+                                          "ARA",
+                                          "ARK",
+                                          "BAK",
+                                          "BAR",
+                                          "DAR",
+                                          "KAR",
+                                          "RAB",
+                                          "ADAK",
+                                          "AKAR",
+                                          "ARAK",
+                                          "BAKA",
+                                          "BARK"
+                                      ]
+                   },
+                   {
+                       "id":  36,
+                       "letters":  "PARMAK",
+                       "gridRows":  7,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "PARMAK",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KARMA",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "MARKA",
+                                         "row":  1,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KAMP",
+                                         "row":  1,
+                                         "col":  7,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "PARA",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "PARK",
+                                         "row":  3,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "AKA",
+                                          "AMA",
+                                          "ARA",
+                                          "ARK",
+                                          "ARP",
+                                          "KAM",
+                                          "KAP",
+                                          "KAR",
+                                          "PAK",
+                                          "RAM",
+                                          "RAP",
+                                          "AKAR",
+                                          "AKMA",
+                                          "ARAK",
+                                          "ARAP",
+                                          "ARMA",
+                                          "KAMA",
+                                          "KAPA",
+                                          "KARA",
+                                          "MARK",
+                                          "KAPMA"
+                                      ]
+                   },
+                   {
+                       "id":  37,
+                       "letters":  "MANTAR",
+                       "gridRows":  9,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "MANTAR",
+                                         "row":  3,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ARTMA",
+                                         "row":  3,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ARMA",
+                                         "row":  3,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ATMA",
+                                         "row":  6,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "MANA",
+                                         "row":  5,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "MART",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "AMA",
+                                          "ANA",
+                                          "ANT",
+                                          "ARA",
+                                          "ART",
+                                          "ATA",
+                                          "MAN",
+                                          "MAT",
+                                          "NAM",
+                                          "NAR",
+                                          "RAM",
+                                          "TAM",
+                                          "TAN",
+                                          "TAR",
+                                          "ANMA",
+                                          "TRAM",
+                                          "MATRA"
+                                      ]
+                   },
+                   {
+                       "id":  38,
+                       "letters":  "ZEYTİN",
+                       "gridRows":  6,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "ZEYTİN",
+                                         "row":  4,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "NİYET",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "YENİ",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "YETİ",
+                                         "row":  2,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "YİNE",
+                                         "row":  2,
+                                         "col":  4,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "TEN",
+                                         "row":  0,
+                                         "col":  6,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ETİ",
+                                          "NET",
+                                          "NEY",
+                                          "TEZ",
+                                          "TİN",
+                                          "YEN",
+                                          "YET",
+                                          "NİTE"
+                                      ]
+                   },
+                   {
+                       "id":  39,
+                       "letters":  "GÖZLÜK",
+                       "gridRows":  7,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "GÖZLÜK",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "GÖZLÜ",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ÖZLÜ",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "GÖL",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "GÖZ",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KÖZ",
+                                         "row":  1,
+                                         "col":  7,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "GÖK",
+                                          "GÜL",
+                                          "KÜL",
+                                          "ÖLÜ"
+                                      ]
+                   },
+                   {
+                       "id":  40,
+                       "letters":  "SÖZLÜK",
+                       "gridRows":  7,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "SÖZLÜK",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SÖZ",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ÖZLÜ",
+                                         "row":  1,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SÖZLÜ",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KÖZ",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KÜL",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "LÜKS",
+                                          "ÖLÜ"
+                                      ]
+                   },
+                   {
+                       "id":  41,
+                       "letters":  "MEYDAN",
+                       "gridRows":  9,
+                       "gridCols":  9,
+                       "words":  [
+                                     {
+                                         "text":  "MEYDAN",
+                                         "row":  5,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "YEM",
+                                         "row":  3,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "NAME",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "DANE",
+                                         "row":  5,
+                                         "col":  6,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "DEM",
+                                         "row":  8,
+                                         "col":  5,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "MEDYA",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "DAM",
+                                          "DEN",
+                                          "EDA",
+                                          "MAN",
+                                          "MEY",
+                                          "NAM",
+                                          "NEY",
+                                          "YAN",
+                                          "YEN"
+                                      ]
+                   },
+                   {
+                       "id":  42,
+                       "letters":  "KARPUZ",
+                       "gridRows":  10,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "KARPUZ",
+                                         "row":  3,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ARZU",
+                                         "row":  3,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KUPA",
+                                         "row":  6,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KURA",
+                                         "row":  6,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "PARK",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "UZAK",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ARK",
+                                          "ARP",
+                                          "KAP",
+                                          "KAR",
+                                          "KUR",
+                                          "PAK",
+                                          "RAP",
+                                          "ZAR",
+                                          "AKUR"
+                                      ]
+                   },
+                   {
+                       "id":  43,
+                       "letters":  "PEYNİR",
+                       "gridRows":  7,
+                       "gridCols":  6,
+                       "words":  [
+                                     {
+                                         "text":  "PEYNİR",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "PERİ",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "PİRE",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "YENİ",
+                                         "row":  3,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "YİNE",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "NEY",
+                                         "row":  5,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "PİR",
+                                          "REY",
+                                          "YEN",
+                                          "YER",
+                                          "ERİN",
+                                          "NİYE"
+                                      ]
+                   },
+                   {
+                       "id":  44,
+                       "letters":  "ÇARŞAF",
+                       "gridRows":  5,
+                       "gridCols":  9,
+                       "words":  [
+                                     {
+                                         "text":  "ÇARŞAF",
+                                         "row":  2,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "AÇAR",
+                                         "row":  1,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "FAÇA",
+                                         "row":  1,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "FAR",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "RAF",
+                                         "row":  4,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ÇAR",
+                                         "row":  0,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ARA"
+                                      ]
+                   },
+                   {
+                       "id":  45,
+                       "letters":  "SİNCAP",
+                       "gridRows":  7,
+                       "gridCols":  7,
+                       "words":  [
+                                     {
+                                         "text":  "SİNCAP",
+                                         "row":  1,
+                                         "col":  1,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "CİNS",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "NİSA",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "İCAP",
+                                         "row":  3,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "CAN",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SAN",
+                                         "row":  5,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ANİ",
+                                          "ASİ",
+                                          "CİN",
+                                          "İSA",
+                                          "PAS",
+                                          "PİS",
+                                          "SAP",
+                                          "SİN",
+                                          "CANİ"
+                                      ]
+                   },
+                   {
+                       "id":  46,
+                       "letters":  "KUMSAL",
+                       "gridRows":  6,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "KUMSAL",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KULA",
+                                         "row":  2,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SUAL",
+                                         "row":  2,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ULAK",
+                                         "row":  5,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KUM",
+                                         "row":  0,
+                                         "col":  4,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SAL",
+                                         "row":  4,
+                                         "col":  4,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "AKS",
+                                          "KAL",
+                                          "KAM",
+                                          "KAS",
+                                          "KUL",
+                                          "KUS",
+                                          "LAM",
+                                          "MAL",
+                                          "SAK",
+                                          "SAM",
+                                          "AKSU"
+                                      ]
+                   },
+                   {
+                       "id":  47,
+                       "letters":  "TAKSİM",
+                       "gridRows":  6,
+                       "gridCols":  9,
+                       "words":  [
+                                     {
+                                         "text":  "TAKSİM",
+                                         "row":  1,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "TAKSİ",
+                                         "row":  1,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "AKİS",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "MİSK",
+                                         "row":  0,
+                                         "col":  7,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "SAİK",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KAT",
+                                         "row":  2,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "AİT",
+                                          "AKS",
+                                          "ASİ",
+                                          "AST",
+                                          "ATİ",
+                                          "İMA",
+                                          "İSA",
+                                          "KAM",
+                                          "KAS",
+                                          "KİT",
+                                          "MAT",
+                                          "MİS",
+                                          "SAK",
+                                          "SAM",
+                                          "SİM",
+                                          "SİT",
+                                          "TAM",
+                                          "TİM",
+                                          "ATİK",
+                                          "KAST",
+                                          "MİAT",
+                                          "SAMİ",
+                                          "SİMA"
+                                      ]
+                   },
+                   {
+                       "id":  48,
+                       "letters":  "BALKON",
+                       "gridRows":  6,
+                       "gridCols":  9,
+                       "words":  [
+                                     {
+                                         "text":  "BALKON",
+                                         "row":  1,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "BALON",
+                                         "row":  1,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KANO",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KLON",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "BAL",
+                                         "row":  3,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KOL",
+                                         "row":  0,
+                                         "col":  7,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ALO",
+                                          "BAK",
+                                          "BAN",
+                                          "BOL",
+                                          "KAL",
+                                          "KAN",
+                                          "LAK",
+                                          "NAL",
+                                          "OBA",
+                                          "ONA",
+                                          "BANK",
+                                          "BLOK",
+                                          "KLAN",
+                                          "KOLA",
+                                          "KABLO"
+                                      ]
+                   },
+                   {
+                       "id":  49,
+                       "letters":  "SANDAL",
+                       "gridRows":  6,
+                       "gridCols":  8,
+                       "words":  [
+                                     {
+                                         "text":  "SANDAL",
+                                         "row":  1,
+                                         "col":  2,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ASLAN",
+                                         "row":  0,
+                                         "col":  2,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "DALAN",
+                                         "row":  1,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ALAN",
+                                         "row":  3,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "SALA",
+                                         "row":  2,
+                                         "col":  0,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "DAL",
+                                         "row":  4,
+                                         "col":  4,
+                                         "direction":  "H"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ADA",
+                                          "ALA",
+                                          "ANA",
+                                          "ASA",
+                                          "NAL",
+                                          "SAN",
+                                          "ALSA",
+                                          "DANA",
+                                          "DANS",
+                                          "LADA",
+                                          "SANA",
+                                          "SANAL"
+                                      ]
+                   },
+                   {
+                       "id":  50,
+                       "letters":  "KARTON",
+                       "gridRows":  8,
+                       "gridCols":  9,
+                       "words":  [
+                                     {
+                                         "text":  "KARTON",
+                                         "row":  1,
+                                         "col":  3,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "AKORT",
+                                         "row":  0,
+                                         "col":  3,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "ORTAK",
+                                         "row":  0,
+                                         "col":  5,
+                                         "direction":  "V"
+                                     },
+                                     {
+                                         "text":  "KART",
+                                         "row":  4,
+                                         "col":  5,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "KORT",
+                                         "row":  4,
+                                         "col":  0,
+                                         "direction":  "H"
+                                     },
+                                     {
+                                         "text":  "ORAN",
+                                         "row":  4,
+                                         "col":  1,
+                                         "direction":  "V"
+                                     }
+                                 ],
+                       "bonusWords":  [
+                                          "ARK",
+                                          "ART",
+                                          "KAN",
+                                          "KAR",
+                                          "KAT",
+                                          "KOR",
+                                          "KOT",
+                                          "NAR",
+                                          "NOT",
+                                          "ONA",
+                                          "ORA",
+                                          "ROT",
+                                          "TAN",
+                                          "TAR",
+                                          "TON",
+                                          "TOR",
+                                          "AKOR",
+                                          "KANO",
+                                          "KANT",
+                                          "KARO",
+                                          "KOTA",
+                                          "NOTA",
+                                          "OKAR",
+                                          "ONAR",
+                                          "ORTA",
+                                          "TANK",
+                                          "TORNA"
+                                      ]
+                   }
+               ]
+}

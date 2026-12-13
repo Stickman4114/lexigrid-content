@@ -1,0 +1,36 @@
+{
+  "contentVersion": 1,
+  "updateNoteTr": "Yeni bölümler ve kartpostallar indirildi!",
+  "updateNoteEn": "New levels and postcards downloaded!",
+  "worldTourUrl": "WorldTourConfig.json",
+  "worldTourVersion": "1",
+  "levelPacks": [
+    {
+      "lang": "tr",
+      "url": "levels_tr.json",
+      "version": "1"
+    },
+    {
+      "lang": "en",
+      "url": "levels_en.json",
+      "version": "1"
+    }
+  ],
+  "landmarkImages": [],
+  "homeBackdrop": {
+    "defaultImageUrl": "",
+    "defaultImageVersion": "1",
+    "rules": [
+      {
+        "id": "winter_theme",
+        "titleTr": "Kış Teması",
+        "titleEn": "Winter Theme",
+        "startDate": "2026-12-20",
+        "endDate": "2027-01-10",
+        "imageUrl": "images/home/home_winter.jpg",
+        "version": "1",
+        "enabled": false
+      }
+    ]
+  }
+}
